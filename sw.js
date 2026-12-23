@@ -1,7 +1,7 @@
 // Le périmètre est celui du service worker, y compris dans un sous-dossier.
 const BASE = new URL('./', self.location.href);
 const CACHE_PREFIX = 'islande-shell-portable:' + BASE.href + ':';
-const CACHE = CACHE_PREFIX + 'v2';
+const CACHE = CACHE_PREFIX + 'v3';
 const FILES = ['./', 'index.html', 'style.css?v=blue-1', 'app.js', 'pwa.js', 'feedback.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png']
   .map(path => new URL(path, BASE).href);
